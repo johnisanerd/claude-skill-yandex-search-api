@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-yandex-search-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Structured Yandex search results without an official API key, via the Apify Yandex Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-yandex-search-api",
+      "source": "./apify-yandex-search-api",
+      "skills": "./",
+      "description": "Get the full Yandex SERP as JSON: organic results with positions and snippets, plus optional ads, knowledge graph, and inline media, targeted by domain, language, and region.",
+      "keywords": ["apify", "yandex", "yandex-search", "serp", "search-api", "seo", "json", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
