@@ -10,7 +10,7 @@ The primary Actor for this skill, plus the Actors worth chaining for adjacent Ya
 
 | User intent | Actor ID | Notes |
 |-------------|----------|-------|
-| Track keyword ranks on Yandex over time | `johnvc/yandex-scrape-yandex-search-results-at-scale---per-result` | Per-result billing; the rank-tracking edition. |
+| Track keyword ranks on Yandex over time | `johnvc/Scrape-Yandex` | Same Actor; see the companion Yandex rank tracker skill. |
 | Find where an image appears on the web | `johnvc/yandex-reverse-image-search` | Reverse image lookups. |
 | Chinese SERP data | `johnvc/Baidu-Search-Scraper` | Baidu equivalent of this skill. |
 | Korean SERP data | `johnvc/naver-search-api` | Web, news, image, video, shopping verticals. |

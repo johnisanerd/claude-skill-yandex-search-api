@@ -19,7 +19,7 @@ A Yandex search API without an official API key. One query returns the full Yand
 - They want to see what ranks on yandex.ru for a query, by city or region.
 - They are doing SEO or competitor research for Russian-speaking markets.
 
-Not for: keyword rank tracking over time (use the pay-per-result Yandex edition), reverse image lookups (use the Yandex Reverse Image Search Actor), or Google SERPs.
+Not for: keyword rank tracking over time (use the companion Yandex rank tracker skill, which runs this same Actor), reverse image lookups (use the Yandex Reverse Image Search Actor), or Google SERPs.
 
 ## What you get (one dataset item per page, tagged by `item_type`)
 
@@ -92,7 +92,7 @@ Billing is a small one-time start fee per run plus a per-page fee, so cost is ro
 ## Honest limits
 
 - Positions reflect the SERP at crawl time for the chosen `lr` region; they vary by region and personalization-free crawling can still fluctuate run to run.
-- This skill reads the SERP; it does not track ranks over time (that is the pay-per-result edition's job).
+- This skill reads the SERP; it does not track ranks over time (the companion Yandex rank tracker skill covers that).
 - Knowledge graph, ads, and inline media appear only when Yandex shows them for that query.
 
 ## Troubleshooting
@@ -105,7 +105,7 @@ See `references/gotchas.md` for cost guardrails and error recovery, and `referen
 
 ## Related Yandex and international SERP Actors
 
-- Yandex Search, pay per result edition (rank tracking): https://apify.com/johnvc/yandex-scrape-yandex-search-results-at-scale---per-result?fpr=9n7kx3&fp_sid=skillrepo
+- Yandex rank tracking skill (same Actor): https://github.com/johnisanerd/claude-skill-yandex-rank-tracker
 - Yandex Reverse Image Search API: https://apify.com/johnvc/yandex-reverse-image-search?fpr=9n7kx3&fp_sid=skillrepo
 - Baidu Search Scraper: https://apify.com/johnvc/Baidu-Search-Scraper?fpr=9n7kx3&fp_sid=skillrepo
 - Naver Search API (Korea): https://apify.com/johnvc/naver-search-api?fpr=9n7kx3&fp_sid=skillrepo
